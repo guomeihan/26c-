@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>picture/apple.png</file>
+        <file>picture/beijing.png</file>
+        <file>picture/cherry.png</file>
+        <file>picture/grape.png</file>
+        <file>picture/melon.png</file>
+        <file>picture/orange.png</file>
+        <file>picture/peach.png</file>
+        <file>picture/pear.png</file>
+        <file>picture/pineapple.png</file>
+        <file>picture/watermelon.png</file>
+        <file>picture/startscene.jpg</file>
+    </qresource>
+</RCC>
