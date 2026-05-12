@@ -15,7 +15,7 @@ MainWindow::MainWindow(QWidget *parent)
     // 禁用滚动条 + 固定窗口大小
     view->setHorizontalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
     view->setVerticalScrollBarPolicy(Qt::ScrollBarAlwaysOff);
-    view->setFixedSize(400, 600);
+    view->setFixedSize(700, 950);
 
     setCentralWidget(view);
 }

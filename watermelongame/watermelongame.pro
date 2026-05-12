@@ -27,12 +27,17 @@ DEFINES += QT_DEPRECATED_WARNINGS
 SOURCES += \
         main.cpp \
         mainwindow.cpp\
-        Fruit.cpp \
+        fruit.cpp \
     gamescene.cpp
 HEADERS += \
         mainwindow.h\
-        Fruit.h \
+        fruit.h \
     gamescene.h
 
 FORMS += \
         mainwindow.ui
+
+DISTFILES +=
+
+RESOURCES += \
+    rescources.qrc
